@@ -4,7 +4,7 @@ Welcome to WWF-conservation-evidence wiki!  Here you will find documentation for
 # Getting Started
 
 ### Tutorials
-  * An Introduction to GitHub
+  * [An Introduction to GitHub](https://guides.github.com/)
   * An Introduction to WWF-conservation-evidence
   * Linking Databases via ODBC (for PC Users)
 
