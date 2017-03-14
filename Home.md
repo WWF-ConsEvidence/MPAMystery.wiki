@@ -4,12 +4,23 @@ Welcome to WWF-conservation-evidence wiki!  Here you will find documentation for
 # Getting Started
 
 ### Tutorials
-  * [An Introduction to GitHub](https://guides.github.com/)
-    * _Check out "Understanding the GitHub Flow" and "Hello World" for a brief overview of GitHub_
-  * [An Introduction to WWF-conservation-evidence](https://github.com/kaclaborn/WWF-conservation-evidence/wiki/An-Introduction-to-WWF-conservation-evidence)
-  * Linking Databases via ODBC (for PC Users)
+  * __What is Git?__
+    * [A brief overview](https://en.wikipedia.org/wiki/Git)
+    * [An in-depth look](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)
+  * __An Introduction to GitHub__
+    * Check out _[Understanding the GitHub Flow](https://guides.github.com/introduction/flow/)_ and _[Hello World](https://guides.github.com/activities/hello-world/)_
+  * __Using GitHub with R and RStudio__
+    * [An annotated guide from _The Molecular Ecologist_](http://www.molecularecologist.com/2013/11/using-github-with-r-and-rstudio/)
+    * Troubleshooting your setup
+  * __Linking Databases via ODBC__
+    * PC users
+    * Mac users
 
-# Functionality
+### An Introduction to WWF-conservation-evidence
+  * [Navigating the repository](https://github.com/kaclaborn/WWF-conservation-evidence/wiki/An-Introduction-to-WWF-conservation-evidence)
+  * 
+
+# Functions
 
 ### MPAMystery/Social
   * **Product Output**
