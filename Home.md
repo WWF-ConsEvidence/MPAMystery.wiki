@@ -24,7 +24,7 @@
     * Mac users
 
 # An Introduction to WWF-conservation-evidence
-  * [Navigating the repository](https://github.com/kaclaborn/WWF-conservation-evidence/wiki/An-Introduction-to-WWF-conservation-evidence)
+  * [Navigating the repository](https://github.com/kaclaborn/WWF-conservation-evidence/wiki/Navigating-the-Repository)
   * MPA Mystery Project background
   * Dashboard Project background
 
