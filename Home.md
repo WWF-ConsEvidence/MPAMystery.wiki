@@ -32,11 +32,12 @@
 
 ## MPA Mystery
 ### Social
-  * **Product Output**
+  * __Object Name Directory__
+  * __Product Output__
     * MPA Impact Summaries
     * MPA Technical Reports
     * QAQC for incoming raw data
-  * **Updating Code** 
+  * __Updating Code__
     * Adding/Modifying MPAs
     * Adding/Modifying settlements
     * Data from a new monitoring year
