@@ -1,5 +1,12 @@
-Welcome to WWF-conservation-evidence wiki!  Here you will find documentation for its uses and functions.
+<p align="center"> <b>Welcome to the WWF-conservation-evidence wiki!</b> </p>
 
+<i>Here you will find:</i>
+* Tutorials on:
+    1. Git and GitHub
+    1. How to link GitHub to RStudio
+    1. Establishing ODBC
+* An Introduction and Roadmap to this Repository
+* Specifics Regarding Functionality and Use
 
 # Getting Started
 
@@ -16,13 +23,15 @@ Welcome to WWF-conservation-evidence wiki!  Here you will find documentation for
     * PC users
     * Mac users
 
-### An Introduction to WWF-conservation-evidence
+# An Introduction to WWF-conservation-evidence
   * [Navigating the repository](https://github.com/kaclaborn/WWF-conservation-evidence/wiki/An-Introduction-to-WWF-conservation-evidence)
-  * 
+  * MPA Mystery Project background
+  * Dashboard Project background
 
-# Functions
+# Functions and Use
 
-### MPAMystery/Social
+## MPA Mystery
+### Social
   * **Product Output**
     * MPA Impact Summaries
     * MPA Technical Reports
@@ -31,3 +40,6 @@ Welcome to WWF-conservation-evidence wiki!  Here you will find documentation for
     * Adding/Modifying MPAs
     * Adding/Modifying settlements
     * Data from a new monitoring year
+### Ecological
+### Cross-Cutting
+## Dashboard
