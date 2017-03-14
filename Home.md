@@ -27,6 +27,7 @@
   * [Navigating the repository](https://github.com/kaclaborn/WWF-conservation-evidence/wiki/Navigating-the-Repository)
   * MPA Mystery Project background
   * Dashboard Project background
+  * Best practices when collaborating in this repository
 
 # Functions and Use
 
