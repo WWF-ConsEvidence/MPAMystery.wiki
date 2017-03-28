@@ -33,7 +33,7 @@
 
 ## MPA Mystery
 ### Social
-  * __Object Name Directory__
+  * __[Object Name Directory](https://github.com/kaclaborn/WWF-conservation-evidence/wiki/Object-Name-Directory:-Social-MPA-Mystery)__
   * __Product Output__
     * MPA Impact Summaries
     * MPA Technical Reports
