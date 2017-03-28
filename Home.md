@@ -20,7 +20,7 @@
     * [An annotated guide from _The Molecular Ecologist_](http://www.molecularecologist.com/2013/11/using-github-with-r-and-rstudio/)
     * Troubleshooting your setup
   * __Linking Databases via ODBC__
-    * PC users
+    * [PC users](https://github.com/kaclaborn/WWF-conservation-evidence/wiki/Establishing-an-ODBC-(for-PC))
     * Mac users
 
 # An Introduction to WWF-conservation-evidence
