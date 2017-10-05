@@ -1,4 +1,4 @@
-The WWF-conservation-evidence repository houses all of the code for the Conservation Evidence team at WWF-US.  All code (to date) is written in the R-programming language.  Subsequently, the repository was designed to be used within an R-project of the same name. 
+The WWF-conservation-evidence repository houses all of the code for the Conservation Evidence team at WWF-US.  All code (to date) is written in the R-programming language.  Consequently, the repository was designed to be used within an R-project of the same name. 
 
 ***
 Current projects included in the repository are: 
