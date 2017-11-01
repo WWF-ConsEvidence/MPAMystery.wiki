@@ -1,4 +1,4 @@
-The following list is not an exhaustive index of all named objects within the MPAMystery/Social R code, but it provides a basic guideline for naming conventions and typical acronyms.
+The following list is not an exhaustive index of all named objects within the 2_Social R code, but it provides a basic guideline for naming conventions and typical acronyms.
 
 # Locations
 
