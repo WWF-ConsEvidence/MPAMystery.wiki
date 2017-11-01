@@ -1,4 +1,4 @@
-<p align="center"> <b>Welcome to the WWF-conservation-evidence wiki!</b> </p>
+<p align="center"> <b>Welcome to the MPAMystery wiki!</b> </p>
 
 <i>Here you will find:</i>
 * Tutorials on:
@@ -23,17 +23,17 @@
     * [PC users](https://github.com/kaclaborn/WWF-conservation-evidence/wiki/Establishing-an-ODBC-(for-PC))
     * Mac users
 
-# An Introduction to WWF-conservation-evidence
-  * [Navigating the repository](https://github.com/kaclaborn/WWF-conservation-evidence/wiki/Navigating-the-Repository)
+# An Introduction to MPAMystery
+  * [Navigating the repository](https://github.com/WWF-ConsEvidence/MPAMystery/wiki/Navigating-the-Repository)
   * MPA Mystery Project background
-  * Dashboard Project background
   * Best practices when collaborating in this repository
 
 # Functions and Use
 
-## MPA Mystery
-### Social
-  * __[Object Name Directory](https://github.com/kaclaborn/WWF-conservation-evidence/wiki/Object-Name-Directory:-Social-MPA-Mystery)__
+## Source_code
+## Ecological Analysis ("1_Eco")
+## Social Analysis ("2_Social")
+  * __[Object Name Directory](https://github.com/WWF-ConsEvidence/MPAMystery/wiki/Object-Name-Directory:-Social-MPA-Mystery)__
   * __Product Output__
     * MPA Impact Summaries
     * MPA Technical Reports
@@ -42,6 +42,3 @@
     * Adding/Modifying MPAs
     * Adding/Modifying settlements
     * Data from a new monitoring year
-### Ecological
-### Cross-Cutting
-## Dashboard
